@@ -1,0 +1,33 @@
+# Godot 4+ specific ignores
+.godot/
+*.import
+
+# Godot-specific ignores
+.godot/
+export.cfg
+export_presets.cfg
+
+# Imports (imported assets)
+.import/
+
+# Mono / C# specific
+bin/
+obj/
+*.csproj
+*.sln
+*.userprefs
+*.user
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Engine binary
+godot
+*.pck
+*.apk
+*.ipa
+*.zip
